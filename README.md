@@ -1,10 +1,14 @@
 # Learning Quickshell
 
+[Open the course website](https://notsoeazy.github.io/learning-quickshell/)
+
 Start with the [lesson plan and chapter links](LESSON-PLAN.md), or read the [complete course](QUICKSHELL-COURSE.md).
 
 ## Chapter progress
 
-Track your progress by editing the checkboxes below (`[ ]` to `[x]`). The website is read-only and does not save progress.
+Track your progress by editing the checkboxes below (`[ ]` to `[x]`).  
+  
+> The website is read-only and does not save progress.
 
 - [ ] [Chapter 1 — Setup & your first shell](chapters/Chapter-01-Setup-and-your-first-shell.md)
 - [ ] [Chapter 2 — The QML language](chapters/Chapter-02-The-QML-language.md)
@@ -33,8 +37,9 @@ record what you covered, any questions or blockers, and what to try next. A dash
 
 ## Run the static wiki locally
 
-The site is plain HTML, CSS, and JavaScript. There is no Python application, build step, CDN, or production package installation.
-It fetches the actual Markdown files, rather than storing chapter content in JavaScript or generated HTML.
+The site is plain HTML, CSS, and JavaScript. It just fetches the actual Markdown files so changes are reflected.
+
+> Use an HTTP server rather than double-clicking `index.html`
 
 Open this folder with VS Code Live Server, or use a basic static HTTP server:
 
@@ -43,33 +48,27 @@ npx --yes http-server . -a 127.0.0.1 -p 8000 -c-1
 ```
 
 Open **http://127.0.0.1:8000**. Stop the server with `Ctrl+C`.
-The command uses Node.js/npm to run a preview server; neither is required by GitHub Pages or the hosted reader.
-Use an HTTP server rather than double-clicking `index.html`, because browsers restrict fetching Markdown through `file://`.
-All rendering libraries are bundled under `web/vendor/`, so the running reader makes no CDN requests.
 
-## Publish on GitHub Pages
+## Make it your own
 
-This checkout already has `main` and the remote `git@github.com:notsoeazy/learning-quickshell.git` configured.
-To publish these files to that repository:
+1. [Fork this repository](https://github.com/notsoeazy/learning-quickshell/fork) into your GitHub account.
+2. Clone your fork, replacing `YOUR_USERNAME` with your GitHub username:
 
-```sh
-git status
-git add .
-git commit -m "Create static Markdown course reader"
-git push origin main
-```
+   ```sh
+   git clone https://github.com/YOUR_USERNAME/learning-quickshell.git
+   cd learning-quickshell
+   ```
 
-Then, on GitHub:
+3. Reset the chapter checkboxes and study log in this README, then use them to track your learning.
+4. Edit the Markdown in `chapters/` with your notes, examples, and exercises. Update `LESSON-PLAN.md` when adding or renaming chapters; it supplies the website's chapter list.
 
-1. Open **notsoeazy/learning-quickshell → Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch **main**, folder **/ (root)**, and click **Save**.
-4. Wait for the Pages deployment to succeed. Check the **Actions** tab for its status.
-5. Open **https://notsoeazy.github.io/learning-quickshell/**.
+Your fork is your own learning notebook. You can edit files directly on GitHub or locally using the preview instructions above.
+If you host your fork on GitHub Pages, replace the website link at the top of this README with your own URL.
 
-Keep `index.html`, `.nojekyll`, `web/`, `chapters/`, `LESSON-PLAN.md`, `QUICKSHELL-COURSE.md`, and `README.md` in the repository root layout shown here.
-The `.nojekyll` file tells Pages to serve these files without Jekyll processing. The reader works under a repository subpath without configuration.
-There is no custom GitHub Actions workflow to maintain.
+## Additional resources
 
-For a different GitHub repository, push the same files there and enable Pages from its publishing branch and root folder.
-Its URL will be `https://USERNAME.github.io/REPOSITORY/`.
+- [Quickshell documentation](https://quickshell.org/docs/) — guides and API reference.
+- [Qt 6 QML reference](https://doc.qt.io/qt-6/qmlreference.html) — QML syntax and language concepts.
+- [Qt Quick reference](https://doc.qt.io/qt-6/qtquick-qmlmodule.html) — visual types, layouts, input, and animation.
+
+Use the documentation matching your installed Quickshell and Qt versions.
