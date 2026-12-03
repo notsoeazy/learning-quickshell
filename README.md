@@ -10,9 +10,9 @@ Track your progress by editing the checkboxes below (`[ ]` to `[x]`).
   
 > The website is read-only and does not save progress.
 
-- [ ] [Chapter 1 — Setup & your first shell](chapters/Chapter-01-Setup-and-your-first-shell.md)
-- [ ] [Chapter 2 — The QML language](chapters/Chapter-02-The-QML-language.md)
-- [ ] [Chapter 3 — Visual items & layout](chapters/Chapter-03-Visual-items-and-layout.md)
+- [x] [Chapter 1 — Setup & your first shell](chapters/Chapter-01-Setup-and-your-first-shell.md)
+- [x] [Chapter 2 — The QML language](chapters/Chapter-02-The-QML-language.md)
+- [x] [Chapter 3 — Visual items & layout](chapters/Chapter-03-Visual-items-and-layout.md)
 - [ ] [Chapter 4 — Interaction & animation](chapters/Chapter-04-Interaction-and-animation.md)
 - [ ] [Chapter 5 — Components, models & loaders](chapters/Chapter-05-Components-models-and-loaders.md)
 - [ ] [Chapter 6 — Windows on Wayland](chapters/Chapter-06-Windows-on-Wayland.md)
